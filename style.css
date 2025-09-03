@@ -1,0 +1,71 @@
+/* Reset default margins/padding across browsers */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Make the body centered with a nice background */
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #4facfe, #00f2fe);
+  color: #333;
+  display: flex;
+  justify-content: center;  /* horizontally center */
+  align-items: center;      /* vertically center */
+  height: 100vh;            /* full screen height */
+}
+
+/* Main container for the app */
+.container {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  width: 350px;
+  text-align: center;
+}
+
+/* Heading */
+h1 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Search box section */
+.search-box {
+  display: flex;
+  gap: 10px;         /* space between input and button */
+  margin-bottom: 20px;
+}
+
+/* Input field */
+.search-box input {
+  flex: 1;           /* take available space */
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1em;
+}
+
+/* Button */
+.search-box button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  background: #4facfe;
+  color: white;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.search-box button:hover {
+  background: #00c6ff;
+}
+
+/* Weather results */
+#weatherResult {
+  font-size: 1.1em;
+  margin-top: 15px;
+}
